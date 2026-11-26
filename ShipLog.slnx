@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShipLog.Api/ShipLog.Api.csproj" />
+  <Project Path="ShipLog.Tests/ShipLog.Tests.csproj" />
+</Solution>
